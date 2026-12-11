@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Clinova - Doctor Landing Page</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="hero-wrapper">
+    <header class="pt-4">
+      <div class="container">
+        <nav class="custom-nav d-flex justify-content-between align-items-center">
+          <a href="#" class="text-decoration-none d-flex align-items-center gap-2">
+            <img src="images/logo.png" alt="Clinova Logo" class="nav-logo" onerror="this.style.display='none'">
+            <span class="fw-bolder fs-4 text-primary-dark">Clinova</span>
+          </a>
+
+          <ul class="list-unstyled d-flex align-items-center gap-4 m-0">
+            <li><a href="#about" class="nav-link-custom">About</a></li>
+            <li><a href="#services" class="nav-link-custom">Services</a></li>
+            <li><a href="#reviews" class="nav-link-custom">Reviews</a></li>
+            <li><a href="#faq" class="nav-link-custom">FAQ</a></li>
+          </ul>
+
+          <a href="#book" class="btn btn-nav-cta d-flex align-items-center gap-2">
+            <i class="bi bi-calendar-check"></i>
+            <span>Book Appointment</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero-section">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-7">
+            <div class="hero-badge d-inline-flex align-items-center gap-2 mb-4">
+              <i class="bi bi-shield-plus text-white"></i>
+              <span>Trusted Medical Clinic</span>
+            </div>
+
+            <h1 class="hero-title mb-4">Exceptional Care for Every Patient</h1>
+
+            <p class="hero-desc mb-4">
+              We provide comprehensive, high-quality healthcare services tailored to meet the unique needs of each patient. Your health and wellbeing are always our top priority.
+            </p>
+
+            <div class="d-flex align-items-center gap-3 pt-2 mb-4">
+              <a href="#book" class="btn btn-hero-primary d-inline-flex align-items-center gap-2">
+                <span>Book Appointment</span>
+                <i class="bi bi-arrow-right"></i>
+              </a>
+              <a href="#services" class="btn btn-hero-secondary">
+                Explore Services
+              </a>
+            </div>
+
+            <div class="hero-rating d-flex align-items-center gap-3 pt-3">
+              <div class="d-flex gap-1 star-yellow">
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+              </div>
+              <span class="text-white fw-bold small">4.9/5 (Trusted by 2,000+ Patients)</span>
+            </div>
+          </div>
+
+          <div class="col-5 d-flex justify-content-end align-self-end">
+            <img src="9ec16cf2bdb8add93d327d733676e60b6fdbe4fa.png" alt="Doctor" class="hero-doctor-img">
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <section class="features-bar">
+    <div class="container">
+      <div class="row g-3">
+        <div class="col-3">
+          <div class="d-flex align-items-center gap-3">
+            <div class="feature-icon-box">
+              <i class="bi bi-clock-history"></i>
+            </div>
+            <div>
+              <h3 class="feature-title m-0">24/7 Medical Support</h3>
+              <p class="feature-sub m-0">Always here for you</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-3">
+          <div class="d-flex align-items-center gap-3">
+            <div class="feature-icon-box">
+              <i class="bi bi-award"></i>
+            </div>
+            <div>
+              <h3 class="feature-title m-0">Expert Specialists</h3>
+              <p class="feature-sub m-0">Top-rated professionals</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-3">
+          <div class="d-flex align-items-center gap-3">
+            <div class="feature-icon-box">
+              <i class="bi bi-cpu"></i>
+            </div>
+            <div>
+              <h3 class="feature-title m-0">Modern Technology</h3>
+              <p class="feature-sub m-0">Advanced diagnostics</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-3">
+          <div class="d-flex align-items-center gap-3">
+            <div class="feature-icon-box">
+              <i class="bi bi-heart-pulse"></i>
+            </div>
+            <div>
+              <h3 class="feature-title m-0">Patient-First Care</h3>
+              <p class="feature-sub m-0">Personalized treatment</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="section-services">
+    <div class="container">
+      <div class="text-center mx-auto mb-5" style="max-width: 672px;">
+        <span class="section-badge d-inline-block mb-3">OUR SERVICES</span>
+        <h2 class="section-heading">Comprehensive Medical Services</h2>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-4">
+          <div class="service-card d-flex flex-column justify-content-between h-100">
+            <div>
+              <div class="service-icon-box mb-4">
+                <i class="bi bi-clipboard2-pulse"></i>
+              </div>
+              <h3 class="service-title mb-3">General Consultation</h3>
+              <p class="service-desc mb-4">
+                Comprehensive medical assessments, routine check-ups, and preventive care strategies for every stage of life.
+              </p>
+            </div>
+            <div class="service-footer d-flex justify-content-between align-items-center pt-3">
+              <span class="service-tag">Primary Care</span>
+              <a href="#" class="service-link text-decoration-none d-inline-flex align-items-center gap-2">
+                <span>Learn More</span>
+                <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-4">
+          <div class="service-card d-flex flex-column justify-content-between h-100">
+            <div>
+              <div class="service-icon-box mb-4">
+                <i class="bi bi-emoji-smile"></i>
+              </div>
+              <h3 class="service-title mb-3">Pediatric Care</h3>
+              <p class="service-desc mb-4">
+                Specialized, gentle medical attention for newborns, infants, children, and adolescents with compassionate experts.
+              </p>
+            </div>
+            <div class="service-footer d-flex justify-content-between align-items-center pt-3">
+              <span class="service-tag">Child Health</span>
+              <a href="#" class="service-link text-decoration-none d-inline-flex align-items-center gap-2">
+                <span>Learn More</span>
+                <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-4">
+          <div class="service-card d-flex flex-column justify-content-between h-100">
+            <div>
+              <div class="service-icon-box mb-4">
+                <i class="bi bi-brightness-high"></i>
+              </div>
+              <h3 class="service-title mb-3">Dental Care</h3>
+              <p class="service-desc mb-4">
+                Advanced oral health treatments, teeth whitening, hygiene maintenance, and pain-free restorative procedures.
+              </p>
+            </div>
+            <div class="service-footer d-flex justify-content-between align-items-center pt-3">
+              <span class="service-tag">Oral Health</span>
+              <a href="#" class="service-link text-decoration-none d-inline-flex align-items-center gap-2">
+                <span>Learn More</span>
+                <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-4">
+          <div class="service-card d-flex flex-column justify-content-between h-100">
+            <div>
+              <div class="service-icon-box mb-4">
+                <i class="bi bi-heart"></i>
+              </div>
+              <h3 class="service-title mb-3">Cardiology Services</h3>
+              <p class="service-desc mb-4">
+                In-depth cardiovascular diagnosis, ECG monitoring, heart disease prevention, and dedicated specialized care.
+              </p>
+            </div>
+            <div class="service-footer d-flex justify-content-between align-items-center pt-3">
+              <span class="service-tag">Heart Care</span>
+              <a href="#" class="service-link text-decoration-none d-inline-flex align-items-center gap-2">
+                <span>Learn More</span>
+                <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-4">
+          <div class="service-card d-flex flex-column justify-content-between h-100">
+            <div>
+              <div class="service-icon-box mb-4">
+                <i class="bi bi-eyedropper"></i>
+              </div>
+              <h3 class="service-title mb-3">Laboratory & Diagnostics</h3>
+              <p class="service-desc mb-4">
+                Fast, highly accurate diagnostic lab tests, pathology screening, and digital imaging results you can trust.
+              </p>
+            </div>
+            <div class="service-footer d-flex justify-content-between align-items-center pt-3">
+              <span class="service-tag">Lab Tests</span>
+              <a href="#" class="service-link text-decoration-none d-inline-flex align-items-center gap-2">
+                <span>Learn More</span>
+                <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-4">
+          <div class="service-card d-flex flex-column justify-content-between h-100">
+            <div>
+              <div class="service-icon-box mb-4">
+                <i class="bi bi-activity"></i>
+              </div>
+              <h3 class="service-title mb-3">Physical Therapy & Rehab</h3>
+              <p class="service-desc mb-4">
+                Tailored rehabilitation and physical therapy programs helping you regain mobility, strength, and comfort.
+              </p>
+            </div>
+            <div class="service-footer d-flex justify-content-between align-items-center pt-3">
+              <span class="service-tag">Recovery</span>
+              <a href="#" class="service-link text-decoration-none d-inline-flex align-items-center gap-2">
+                <span>Learn More</span>
+                <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" class="section-testimonials">
+    <div class="container">
+      <div class="text-center mx-auto mb-5" style="max-width: 576px;">
+        <span class="section-badge-outlined d-inline-block mb-3">PATIENT STORIES</span>
+        <h2 class="section-heading">What Our Patients Say</h2>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-5">
+          <div class="featured-review-card h-100 d-flex flex-column justify-content-between overflow-hidden">
+            <div class="position-relative">
+              <img src="67a2cdd0cbe874e7d8a43d044425752e9b5f2546.jpg" alt="Telehealth Consultation" class="featured-review-img w-100">
+              <div class="video-badge d-inline-flex align-items-center gap-2">
+                <i class="bi bi-camera-video-fill"></i>
+                <span>Telehealth Consultation</span>
+              </div>
+            </div>
+
+            <div class="p-4 d-flex flex-column justify-content-between flex-grow-1">
+              <div>
+                <div class="d-flex gap-1 star-yellow mb-3">
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                </div>
+                <blockquote class="featured-quote mb-4">
+                  “The telemedicine appointment was seamless, quick, and accurate. The doctor answered all my questions with utmost patience and provided precise advice.”
+                </blockquote>
+              </div>
+
+              <div class="featured-author d-flex align-items-center gap-3 pt-3">
+                <img src="small1.jpg" alt="David Miller" class="author-avatar-lg">
+                <div>
+                  <h4 class="text-white fw-semibold small m-0">David Miller</h4>
+                  <div class="d-flex align-items-center gap-1 verified-light">
+                    <i class="bi bi-patch-check-fill"></i>
+                    <span>Verified Patient</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-7">
+          <div class="row g-3 h-100">
+            <div class="col-6">
+              <div class="review-card h-100 d-flex flex-column justify-content-between">
+                <div>
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <div class="d-flex gap-1 star-blue">
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                    </div>
+                    <i class="bi bi-quote quote-icon"></i>
+                  </div>
+                  <p class="review-text mb-4">
+                    “The doctors at Clinova took the time to truly listen to my concerns. The personalized care and attention were unlike any hospital I've been to before.”
+                  </p>
+                </div>
+                <div class="review-author d-flex align-items-center gap-3 pt-3">
+                  <img src="small2.jpg" alt="Alex Robinson" class="author-avatar">
+                  <div>
+                    <h4 class="author-name m-0">Alex Robinson</h4>
+                    <div class="d-flex align-items-center gap-1 verified-blue">
+                      <i class="bi bi-patch-check-fill"></i>
+                      <span>Verified Patient</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-6">
+              <div class="review-card h-100 d-flex flex-column justify-content-between">
+                <div>
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <div class="d-flex gap-1 star-blue">
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                    </div>
+                    <i class="bi bi-quote quote-icon"></i>
+                  </div>
+                  <p class="review-text mb-4">
+                    “Booking an appointment took seconds, and the clinic staff were prompt and polite. Outstanding clinic environment and world-class doctors.”
+                  </p>
+                </div>
+                <div class="review-author d-flex align-items-center gap-3 pt-3">
+                  <img src="small3.jpg" alt="Sarah Chen" class="author-avatar">
+                  <div>
+                    <h4 class="author-name m-0">Sarah Chen</h4>
+                    <div class="d-flex align-items-center gap-1 verified-blue">
+                      <i class="bi bi-patch-check-fill"></i>
+                      <span>Verified Patient</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-6">
+              <div class="review-card h-100 d-flex flex-column justify-content-between">
+                <div>
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <div class="d-flex gap-1 star-blue">
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                    </div>
+                    <i class="bi bi-quote quote-icon"></i>
+                  </div>
+                  <p class="review-text mb-4">
+                    “Dr. Evans and the nursing team were exceptional. They made a stressful procedure feel calm and completely manageable. Thank you!”
+                  </p>
+                </div>
+                <div class="review-author d-flex align-items-center gap-3 pt-3">
+                  <img src="small4.jpg" alt="Marcus Miller" class="author-avatar">
+                  <div>
+                    <h4 class="author-name m-0">Marcus Miller</h4>
+                    <div class="d-flex align-items-center gap-1 verified-blue">
+                      <i class="bi bi-patch-check-fill"></i>
+                      <span>Verified Patient</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-6">
+              <div class="review-card h-100 d-flex flex-column justify-content-between">
+                <div>
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <div class="d-flex gap-1 star-blue">
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                    </div>
+                    <i class="bi bi-quote quote-icon"></i>
+                  </div>
+                  <p class="review-text mb-4">
+                    “The follow-up care and remote check-ins gave me so much peace of mind during recovery. Truly top-tier healthcare services.”
+                  </p>
+                </div>
+                <div class="review-author d-flex align-items-center gap-3 pt-3">
+                  <img src="small5.jpg" alt="Elena Rossi" class="author-avatar">
+                  <div>
+                    <h4 class="author-name m-0">Elena Rossi</h4>
+                    <div class="d-flex align-items-center gap-1 verified-blue">
+                      <i class="bi bi-patch-check-fill"></i>
+                      <span>Verified Patient</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="section-faq">
+    <div class="container">
+      <div class="mx-auto" style="max-width: 832px;">
+        <div class="text-center mb-5">
+          <span class="section-badge d-inline-flex align-items-center gap-2 mb-3">
+            <i class="bi bi-question-circle-fill"></i>
+            <span>GOT QUESTIONS?</span>
+          </span>
+          <h2 class="section-heading">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="accordion custom-accordion" id="clinovaFaq">
+          <div class="accordion-item mb-3">
+            <h2 class="accordion-header">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                <span>How do I book an appointment at Clinova?</span>
+                <span class="faq-icon-circle ms-auto"><i class="bi bi-chevron-down"></i></span>
+              </button>
+            </h2>
+            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#clinovaFaq">
+              <div class="accordion-body">
+                You can book an appointment directly online using our "Book Appointment" button, or call our 24/7 reception desk for immediate scheduling.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item mb-3">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                <span>Do you accept health insurance plans?</span>
+                <span class="faq-icon-circle ms-auto"><i class="bi bi-chevron-down"></i></span>
+              </button>
+            </h2>
+            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#clinovaFaq">
+              <div class="accordion-body">
+                Yes, we partner with most major national and international health insurance providers. Contact our billing team to verify your coverage.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item mb-3">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                <span>Are telemedicine consultations available?</span>
+                <span class="faq-icon-circle ms-auto"><i class="bi bi-chevron-down"></i></span>
+              </button>
+            </h2>
+            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#clinovaFaq">
+              <div class="accordion-body">
+                Absolutely. You can schedule secure HD video consultations with our specialists from the comfort of your home.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item mb-3">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                <span>What should I bring to my first clinic visit?</span>
+                <span class="faq-icon-circle ms-auto"><i class="bi bi-chevron-down"></i></span>
+              </button>
+            </h2>
+            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#clinovaFaq">
+              <div class="accordion-body">
+                Please bring a valid ID, your insurance card, and any recent medical records, lab results, or list of current medications.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                <span>How quickly will I receive my lab test results?</span>
+                <span class="faq-icon-circle ms-auto"><i class="bi bi-chevron-down"></i></span>
+              </button>
+            </h2>
+            <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#clinovaFaq">
+              <div class="accordion-body">
+                Most routine diagnostic and blood test results are available within 24 hours via our secure online patient portal.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="book" class="section-cta">
+    <div class="container">
+      <div class="cta-box mx-auto text-center position-relative overflow-hidden">
+        <div class="cta-blur-top"></div>
+        <div class="cta-blur-bottom"></div>
+
+        <div class="position-relative z-2 mx-auto" style="max-width: 672px;">
+          <h2 class="cta-title mb-3">Ready to Prioritize Your Health?</h2>
+          <p class="cta-desc mb-4">
+            Schedule your consultation today with our experienced medical specialists and take the first step toward a healthier future.
+          </p>
+          <div class="d-flex justify-content-center align-items-center gap-3 pt-2">
+            <a href="#" class="btn btn-cta-primary d-inline-flex align-items-center gap-2">
+              <i class="bi bi-calendar2-plus"></i>
+              <span>Schedule Consultation</span>
+            </a>
+            <a href="#" class="btn btn-cta-secondary d-inline-flex align-items-center gap-2">
+              <i class="bi bi-telephone"></i>
+              <span>Contact Clinic</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer-section">
+    <div class="container">
+      <div class="row pb-5 footer-top-border">
+        <div class="col-4">
+          <a href="#" class="text-decoration-none d-inline-flex align-items-center gap-2 mb-3">
+            <img src="images/logo.png" alt="Clinova" class="footer-logo" onerror="this.style.display='none'">
+            <span class="fw-bolder fs-4 text-primary-dark">Clinova</span>
+          </a>
+          <p class="footer-desc mb-4">
+            Delivering compassionate, modern, and patient-centered medical care with trusted specialists across every department.
+          </p>
+          <div class="d-flex align-items-center gap-2">
+            <a href="#" class="social-circle"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="social-circle"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="social-circle"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-circle"><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+
+        <div class="col-2 offset-1">
+          <h4 class="footer-heading mb-3">QUICK LINKS</h4>
+          <ul class="list-unstyled d-flex flex-column gap-2 m-0">
+            <li><a href="#" class="footer-link">About Us</a></li>
+            <li><a href="#" class="footer-link">Our Services</a></li>
+            <li><a href="#" class="footer-link">Medical Team</a></li>
+            <li><a href="#" class="footer-link">Patient Reviews</a></li>
+            <li><a href="#" class="footer-link">Book Appointment</a></li>
+          </ul>
+        </div>
+
+        <div class="col-2">
+          <h4 class="footer-heading mb-3">SPECIALTIES</h4>
+          <ul class="list-unstyled d-flex flex-column gap-2 m-0">
+            <li><a href="#" class="footer-link">General Medicine</a></li>
+            <li><a href="#" class="footer-link">Pediatric Care</a></li>
+            <li><a href="#" class="footer-link">Dental Services</a></li>
+            <li><a href="#" class="footer-link">Cardiology Unit</a></li>
+            <li><a href="#" class="footer-link">Laboratory Diagnostics</a></li>
+          </ul>
+        </div>
+
+        <div class="col-3">
+          <h4 class="footer-heading mb-3">WHERE TO FIND US</h4>
+          <ul class="list-unstyled d-flex flex-column gap-3 m-0">
+            <li class="d-flex align-items-start gap-2 footer-contact-item">
+              <i class="bi bi-geo-alt-fill text-sky mt-1"></i>
+              <span>120 Medical Plaza, Health District, NY</span>
+            </li>
+            <li class="d-flex align-items-center gap-2 footer-contact-item">
+              <i class="bi bi-telephone-fill text-sky"></i>
+              <span>+1 (555) 234-5678</span>
+            </li>
+            <li class="d-flex align-items-center gap-2 footer-contact-item">
+              <i class="bi bi-envelope-fill text-sky"></i>
+              <span>care@clinovahealth.com</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="d-flex justify-content-between align-items-center pt-4">
+        <span class="footer-copy">© 2026 Clinova Medical Clinic. All rights reserved.</span>
+        <div class="d-flex gap-4">
+          <a href="#" class="footer-bottom-link">Privacy Policy</a>
+          <a href="#" class="footer-bottom-link">Terms of Service</a>
+          <a href="#" class="footer-bottom-link">HIPAA</a>
+          <a href="#" class="footer-bottom-link">Cookie Preferences</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
